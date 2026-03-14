@@ -1,0 +1,107 @@
+/* Leaderboard Page Styles */
+
+.leaderboard-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  padding: 40px 20px;
+  color: #fff;
+}
+
+.leaderboard-container h1 {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+}
+
+.my-rank {
+  text-align: center;
+  background: #0f0f23;
+  padding: 20px;
+  border-radius: 12px;
+  max-width: 400px;
+  margin: 0 auto 30px auto;
+  border: 2px solid #00d9ff;
+}
+
+.my-rank strong {
+  color: #00d9ff;
+}
+
+.leaders-list {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.leader-row {
+  display: flex;
+  align-items: center;
+  background: #0f0f23;
+  padding: 15px 25px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  transition: transform 0.2s;
+}
+
+.leader-row:hover {
+  transform: translateX(5px);
+}
+
+.leader-row.my-row {
+  border: 2px solid #00d9ff;
+  background: #1a1a3e;
+}
+
+.rank {
+  font-size: 24px;
+  width: 60px;
+  text-align: center;
+}
+
+.player-name {
+  flex: 1;
+  font-size: 18px;
+  color: #fff;
+}
+
+.player-score {
+  color: #00d9ff;
+  font-weight: 600;
+  font-size: 18px;
+}
+
+.loading, .no-data {
+  text-align: center;
+  color: #888;
+  padding: 50px;
+}
+
+/* Top 3 special styling */
+.leader-row:nth-child(1) {
+  background: linear-gradient(135deg, #ffd700 0%, #ffcc00 100%);
+  color: #000;
+}
+
+.leader-row:nth-child(1) .player-name,
+.leader-row:nth-child(1) .player-score {
+  color: #000;
+}
+
+.leader-row:nth-child(2) {
+  background: linear-gradient(135deg, #c0c0c0 0%, #a8a8a8 100%);
+  color: #000;
+}
+
+.leader-row:nth-child(2) .player-name,
+.leader-row:nth-child(2) .player-score {
+  color: #000;
+}
+
+.leader-row:nth-child(3) {
+  background: linear-gradient(135deg, #cd7f32 0%, #b87333 100%);
+  color: #000;
+}
+
+.leader-row:nth-child(3) .player-name,
+.leader-row:nth-child(3) .player-score {
+  color: #000;
+}

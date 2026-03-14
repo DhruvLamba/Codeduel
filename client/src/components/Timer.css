@@ -1,0 +1,42 @@
+/* Timer Component Styles */
+
+.timer {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #1a1a2e;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 24px;
+  font-weight: bold;
+  font-family: monospace;
+}
+
+.timer-icon {
+  font-size: 20px;
+}
+
+.timer-value {
+  color: #00d9ff;
+}
+
+/* Warning: Less than 1 minute */
+.timer.low .timer-value {
+  color: #ffaa00;
+  animation: pulse 1s ease-in-out infinite;
+}
+
+/* Critical: Less than 30 seconds */
+.timer.critical {
+  background: #ff4444;
+}
+
+.timer.critical .timer-value {
+  color: #fff;
+  animation: pulse 0.5s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
